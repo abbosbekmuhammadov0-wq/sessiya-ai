@@ -15,23 +15,23 @@ export default function Home() {
       <footer className="w-full border-t py-6 md:px-40">
         <div className="flex flex-col items-center justify-between gap-4 md:flex-row w-3/4 mx-auto">
           <div className="flex items-center gap-1 font-bold ">
-            Quizify <Slack />
+            SessiyaAI <Slack />
           </div>
           <p className="text-center text-sm text-muted-foreground md:text-left">
-            &copy; {new Date().getFullYear()} Quizify All rights reserved.
+            &copy; {new Date().getFullYear()} SessiyaAI. Barcha huquqlar himoyalangan.
           </p>
           <div className="flex gap-4">
             <Link
-              href="/login"
+              href="/platform"
               className="text-sm text-muted-foreground hover:text-foreground"
             >
-              Admin
+              O‘qituvchi
             </Link>
             <Link
-              href="/login"
+              href="/platform"
               className="text-sm text-muted-foreground hover:text-foreground"
             >
-              Student
+              Talaba
             </Link>
           </div>
         </div>

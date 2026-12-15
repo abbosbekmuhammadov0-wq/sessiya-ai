@@ -1,6 +1,7 @@
 "use client";
-import React, { useRef } from "react";
+import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { twMerge } from "tailwind-merge";
 import { TracingBeam } from "./ui/tracing-beam";
 import { Button } from "./ui/button";
@@ -12,7 +13,7 @@ export function TracingBeamDemo() {
       <TracingBeam className="px-6 py-12">
         <div className="max-w-6xl mx-auto antialiased pt-8 relative">
           <h1 className="text-5xl font-bold mb-10 text-center text-gray-850 dark:text-white">
-            Our Learning Journey
+            O‘quv yo‘li
           </h1>
           {dummyContent.map((item, index) => (
             <motion.div
@@ -61,7 +62,9 @@ export function TracingBeamDemo() {
                   {item.description}
                 </div>
 
-                <Button>Learn More</Button>
+                <Link href="/platform">
+                  <Button>Sinab ko‘rish</Button>
+                </Link>
               </div>
             </motion.div>
           ))}
@@ -73,44 +76,49 @@ export function TracingBeamDemo() {
 
 const dummyContent = [
   {
-    title: "Interactive Quizzes for Effective Learning",
+    title: "Talabalar uchun 30 soniyalik tayyorgarlik",
     description: (
       <>
         <p>
-          Quizify offers engaging, interactive quizzes designed to reinforce your knowledge through active recall. 
-          Our adaptive quiz engine tailors questions to your skill level, helping you focus on areas that need improvement while building confidence in topics you already understand.
+          SessiyaAI ma’ruza matnini tezkor konspekt, mashq testlari va og‘zaki
+          imtihon uchun bilet savollariga aylantiradi. Universitet talabalari
+          sessiya oldidan shaxsiy trener bilan mashq qiladi — yodlash emas,
+          tushunish va eslab qolish.
         </p>
       </>
     ),
-    badge: "Quizzes",
+    badge: "Talaba",
     image:
       "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=3540&q=80",
   },
   {
-    title: "Track Your Progress and Growth",
+    title: "O‘qituvchilar uchun AI test bazasi",
     description: (
       <>
         <p>
-          Monitor your learning journey with comprehensive analytics and progress tracking. See your improvement over time, 
-          identify knowledge gaps, and celebrate milestones as you advance through increasingly challenging content tailored to your goals.
+          O‘qituvchi ma’ruzani yuklaydi — SessiyaAI javob kalitli savollar,
+          qiyinlik darajasi va izohlar bilan tayyor test bazasini tuzadi.
+          Keraksiz savollarni o‘chirib, dars yoki nazorat ishiga moslab olish
+          mumkin.
         </p>
       </>
     ),
-    badge: "Progress",
+    badge: "O‘qituvchi",
     image:
       "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=3540&q=80",
   },
   {
-    title: "Multiple Quiz Formats for Any Subject",
+    title: "Taymerli onlayn nazorat",
     description: (
       <>
         <p>
-          Choose from various quiz types including multiple choice, flashcards, fill-in-the-blank, and timed challenges. 
-          Our platform supports learning across diverse subjects, from academic topics to professional certifications and personal interests.
+          Anti-cheating imtihon: vaqt chegarasi, avtomatik yakunlash va boshqa
+          oynaga o‘tishni aniqlash. Talaba mashq qiladi, o‘qituvchi esa halol
+          nazoratni bir tugma bilan ishga tushiradi.
         </p>
       </>
     ),
-    badge: "Formats",
+    badge: "Nazorat",
     image:
       "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=3540&q=80",
   },

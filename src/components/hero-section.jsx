@@ -43,23 +43,33 @@ export default function HeroSection() {
           className="text-4xl md:text-5xl lg:text-7xl font-bold max-w-7xl mx-auto text-center relative z-20 py-6 bg-clip-text text-transparent bg-gradient-to-b from-neutral-800 via-neutral-700 to-neutral-700 dark:from-neutral-800 dark:via-white dark:to-white"
           variants={itemVariants}
         >
-          Secure Online Exams <br />
-          <Cover>&amp; Instant</Cover> Certification
+          Ma’ruzalardan <Cover>30 Soniyada</Cover> <br />
+          Shaxsiy Imtihon Treneri
         </motion.h1>
 
         <motion.blockquote
           className="max-w-5xl mx-auto text-center border-l-4 border-neutral-300 dark:border-neutral-700 pl-4 py-2 mt-6 italic text-lg text-muted-foreground"
           variants={itemVariants}
         >
-          Our platform enables educational institutions and professional
-          organizations to conduct secure, automated exams with real-time
-          analytics and instant certification.
+          Talabalar uchun tezkor konspekt va bilet savollari, o‘qituvchilar
+          uchun esa AI test bazasi va onlayn nazorat tizimi.
         </motion.blockquote>
 
-        <motion.div variants={itemVariants}>
-          <Link href="/signup">
-            <Button className="mt-8 h-18 w-60 text-2xl relative overflow-hidden group">
-              <span className="relative z-10">Get Started</span>
+        <motion.div
+          variants={itemVariants}
+          className="mt-8 flex flex-col sm:flex-row items-center gap-4"
+        >
+          <Link href="/platform">
+            <Button className="h-18 w-60 text-2xl relative overflow-hidden group">
+              <span className="relative z-10">Platformaga kirish</span>
+            </Button>
+          </Link>
+          <Link href="/platform">
+            <Button
+              variant="outline"
+              className="h-18 w-60 text-2xl relative overflow-hidden group"
+            >
+              <span className="relative z-10">Sinab ko‘rish</span>
             </Button>
           </Link>
         </motion.div>

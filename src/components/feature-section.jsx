@@ -42,33 +42,33 @@ export function FeatureSection() {
 
   const features = [
     {
-      title: "Timed Exams",
-      description: "Set time limits for exams with auto-submission when time expires",
+      title: "Tezkor konspekt",
+      description: "Ma’ruzadan 30 soniyada asosiy tezislar — talaba sessiya oldidan tezkor takrorlaydi",
       icon: <IconClock size={24} />,
     },
     {
-      title: "Randomized Questions",
-      description: "Prevent cheating with randomized question order for each attempt",
-      icon: <IconArrowsShuffle size={24} />,
-    },
-    {
-      title: "Auto-Grading",
-      description: "Instant evaluation of MCQs and objective questions",
+      title: "Mashq testlari",
+      description: "Shaxsiy savollar, izohlar va darhol natija bilan o‘zlashtirishni mustahkamlash",
       icon: <IconCheckbox size={24} />,
     },
     {
-      title: "Performance Analytics",
-      description: "Detailed insights and reports on exam performance",
+      title: "Bilet savollari",
+      description: "Og‘zaki imtihon uchun flashcardlar: savol bir tomonda, qisqa javob ikkinchisida",
+      icon: <IconArrowsShuffle size={24} />,
+    },
+    {
+      title: "AI test bazasi",
+      description: "O‘qituvchi uchun javob kalitli savollar, qiyinlik darajasi va tahrirlash paneli",
       icon: <IconChartBar size={24} />,
     },
     {
-      title: "Certificate Generation",
-      description: "Automatic PDF certificate generation upon passing exams",
+      title: "Taymerli imtihon",
+      description: "Vaqt chegarasi va avtomatik yakunlash bilan onlayn nazorat ishini ishga tushirish",
       icon: <IconCertificate size={24} />,
     },
     {
-      title: "Secure Environment",
-      description: "Anti-cheating measures including tab-switching detection",
+      title: "Anti-cheating",
+      description: "Boshqa oynaga o‘tishni aniqlash va halol imtihon muhiti",
       icon: <IconShieldLock size={24} />,
     },
   ];
@@ -80,22 +80,22 @@ export function FeatureSection() {
           <div className="flex flex-col items-center justify-center space-y-4 text-center">
             <h2
               className="text-2xl relative z-20 md:text-4xl lg:text-7xl font-bold text-center text-black dark:text-white font-sans tracking-tight">
-              Platform{" "}
+              Platforma{" "}
               <div
                 className="relative mx-auto inline-block w-max [filter:drop-shadow(0px_1px_3px_rgba(27,_37,_80,_0.14))]">
                 <div
                   className="absolute left-0 top-[1px] bg-clip-text bg-no-repeat text-transparent bg-gradient-to-r py-4 from-purple-500 via-violet-500 to-pink-500 [text-shadow:0_0_rgba(0,0,0,0.1)]">
-                  <span className="">Features</span>
+                  <span className="">imkoniyatlari</span>
                 </div>
                 <div
                   className="relative bg-clip-text text-transparent bg-no-repeat bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 py-4">
-                  <span className="">Features</span>
+                  <span className="">imkoniyatlari</span>
                 </div>
               </div>
             </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed relative z-20">
-              Everything you need to conduct secure online exams and
-              provide instant certification
+              Talabalar uchun konspekt, mashq va biletlar; o‘qituvchilar uchun
+              AI test bazasi va onlayn nazorat — hammasi bitta ekotizimda
             </p>
           </div>
           

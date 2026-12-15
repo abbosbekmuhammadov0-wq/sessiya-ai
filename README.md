@@ -4,7 +4,7 @@ A comprehensive platform for creating, administering, and analyzing interactive 
 
 ## 📝 About
 
-Quizify is a modern platform designed to streamline the creation, administration, and evaluation of exams and quizzes. It offers intuitive tools for educators, trainers, and organizations to create engaging assessments, track participant progress, and analyze results in real-time.
+SessiyaAI is a modern platform designed to streamline the creation, administration, and evaluation of exams and quizzes. It offers intuitive tools for educators, trainers, and organizations to create engaging assessments, track participant progress, and analyze results in real-time.
 
 ## ✨ Features
 
@@ -90,7 +90,7 @@ When deploying to Vercel or other hosting platforms, you'll need to:
 
 ## 🤖 AI Quiz Generation
 
-Quizify includes a powerful AI quiz generation feature powered by Gemini API that allows educators to:
+SessiyaAI includes a powerful AI quiz generation feature powered by Gemini API that allows educators to:
 - Create quizzes from any topic or subject area
 - Specify difficulty levels and question types
 - Generate complete quiz sets with correct answers and distractors

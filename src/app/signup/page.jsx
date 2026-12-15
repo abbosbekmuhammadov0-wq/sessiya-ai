@@ -156,7 +156,7 @@ const handleSubmit = async (e) => {
           <CardHeader className="space-y-1">
             <div className="flex justify-center">
               <div className="flex items-center gap-2 font-bold text-4xl">
-                Quizify
+                SessiyaAI
               </div>
             </div>
             <CardTitle className="text-2xl text-center">

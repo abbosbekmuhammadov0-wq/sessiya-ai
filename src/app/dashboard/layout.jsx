@@ -2,8 +2,8 @@ import React from "react";
 import { DashboardSidebar } from "@/components/dashboard-sidebar";
 
 export const metadata = {
-  title: "Dashboard | Quizify",
-  description: "Quizify is a platform for creating and taking exams and short quizzes.",
+  title: "Dashboard | SessiyaAI",
+  description: "SessiyaAI — talaba va o‘qituvchilar uchun AI ekotizim.",
 };
 
 

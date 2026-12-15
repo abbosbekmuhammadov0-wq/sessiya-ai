@@ -3,13 +3,13 @@ import SessionProvider from "@/components/session-provider";
 import "./globals.css";
 
 export const metadata = {
-  title: "Quizify",
-  description: "Quizify is a platform for creating and taking quizzes.",
+  title: "SessiyaAI",
+  description: "SessiyaAI — Talaba va Ustozlar uchun AI Ekotizim.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="uz" suppressHydrationWarning>
       <body>
         <ThemeProvider
           attribute="class"

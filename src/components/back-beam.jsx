@@ -37,11 +37,11 @@ export function BackgroundBeamsDemo() {
           <div className="flex flex-col items-center justify-center space-y-4 text-center">
             <div className="space-y-2">
               <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl text-foreground dark:text-white">
-                How It Works
+                Qanday ishlaydi
               </h2>
               <p className="max-w-[900px] text-muted-foreground dark:text-neutral-300 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                Our platform simplifies the entire exam process from
-                creation to certification
+                Ma’ruzadan shaxsiy trenergacha — uch qadamda, talaba va
+                o‘qituvchi uchun
               </p>
             </div>
           </div>
@@ -49,21 +49,21 @@ export function BackgroundBeamsDemo() {
             {[
               {
                 step: "1",
-                title: "Create Exams",
+                title: "Ma’ruza yuklang",
                 description:
-                  "Admins create exams with various question types and set parameters",
+                  "Matn yoki .txt fayl kiriting — talaba mashq, o‘qituvchi esa test bazasi uchun",
               },
               {
                 step: "2",
-                title: "Take Exams",
+                title: "AI tahlil qiladi",
                 description:
-                  "Students take secure, timed exams with anti-cheating measures",
+                  "Konspekt, mashq savollari va biletlar bir necha soniyada tayyor bo‘ladi",
               },
               {
                 step: "3",
-                title: "Get Certified",
+                title: "Mashq yoki nazorat",
                 description:
-                  "Receive instant results, analytics, and downloadable certificates",
+                  "Talaba mashq qiladi; o‘qituvchi taymerli anti-cheating imtihonni ishga tushiradi",
               },
             ].map((step, index) => (
               <motion.div

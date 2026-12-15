@@ -60,7 +60,7 @@ export function DashboardSidebar({ children }) {
           <SidebarHeader className="border-b h-16 flex items-start justify-center">
             <div className="flex items-center gap-2 px-2 font-bold text-xl">
               <Link href="/" className="w-full flex items-center gap-1">
-                Quizify <Slack />
+                SessiyaAI <Slack />
               </Link>
             </div>
           </SidebarHeader>
