@@ -5,7 +5,6 @@ import { Cover } from "@/components/ui/cover";
 import { Button } from "./ui/button";
 import Link from "next/link";
 import { FloatingQuizElements } from "./floating-quiz-elements";
-import { TracingBeamDemo } from "./tracing";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -55,28 +54,14 @@ export default function HeroSection() {
           uchun esa AI test bazasi va onlayn nazorat tizimi.
         </motion.blockquote>
 
-        <motion.div
-          variants={itemVariants}
-          className="mt-8 flex flex-col sm:flex-row items-center gap-4"
-        >
-          <Link href="/platform">
-            <Button className="h-18 w-60 text-2xl relative overflow-hidden group">
-              <span className="relative z-10">Platformaga kirish</span>
-            </Button>
-          </Link>
-          <Link href="/platform">
-            <Button
-              variant="outline"
-              className="h-18 w-60 text-2xl relative overflow-hidden group"
-            >
-              <span className="relative z-10">Sinab ko‘rish</span>
+        <motion.div variants={itemVariants} className="mt-8">
+          <Link href="/kirish">
+            <Button className="h-18 px-12 text-2xl relative overflow-hidden group bg-white text-black hover:bg-zinc-200 cursor-pointer transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-white/10 active:translate-y-0">
+              <span className="relative z-10">Boshlash</span>
             </Button>
           </Link>
         </motion.div>
 
-        <motion.div variants={itemVariants} className="max-w-5xl mx-auto mt-12">
-          <TracingBeamDemo />
-        </motion.div>
       </motion.div>
     </div>
   );

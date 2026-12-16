@@ -42,32 +42,32 @@ export function FeatureSection() {
 
   const features = [
     {
-      title: "Tezkor konspekt",
-      description: "Ma’ruzadan 30 soniyada asosiy tezislar — talaba sessiya oldidan tezkor takrorlaydi",
+      title: "Tezkor AI Konspekt",
+      description: "Ma’ruza matnidan bir necha soniyada asosiy tezislar va 5 bandli xulosa",
       icon: <IconClock size={24} />,
     },
     {
-      title: "Mashq testlari",
-      description: "Shaxsiy savollar, izohlar va darhol natija bilan o‘zlashtirishni mustahkamlash",
-      icon: <IconCheckbox size={24} />,
-    },
-    {
-      title: "Bilet savollari",
-      description: "Og‘zaki imtihon uchun flashcardlar: savol bir tomonda, qisqa javob ikkinchisida",
-      icon: <IconArrowsShuffle size={24} />,
-    },
-    {
-      title: "AI test bazasi",
-      description: "O‘qituvchi uchun javob kalitli savollar, qiyinlik darajasi va tahrirlash paneli",
-      icon: <IconChartBar size={24} />,
-    },
-    {
-      title: "Taymerli imtihon",
+      title: "Taymerli Imtihon",
       description: "Vaqt chegarasi va avtomatik yakunlash bilan onlayn nazorat ishini ishga tushirish",
       icon: <IconCertificate size={24} />,
     },
     {
-      title: "Anti-cheating",
+      title: "Aralash Savollar",
+      description: "Oson, o‘rta va qiyin darajadagi variantli test savollari bir testda",
+      icon: <IconArrowsShuffle size={24} />,
+    },
+    {
+      title: "Avto-Baholash",
+      description: "Darhol natija, to‘g‘ri javoblar va har bir savolga qisqa izoh",
+      icon: <IconCheckbox size={24} />,
+    },
+    {
+      title: "Bilet Kartochkalari",
+      description: "Og‘zaki imtihon uchun flip-card formatida savol-javob kartochkalari",
+      icon: <IconChartBar size={24} />,
+    },
+    {
+      title: "Anti-Cheating Nazorati",
       description: "Boshqa oynaga o‘tishni aniqlash va halol imtihon muhiti",
       icon: <IconShieldLock size={24} />,
     },
@@ -85,11 +85,11 @@ export function FeatureSection() {
                 className="relative mx-auto inline-block w-max [filter:drop-shadow(0px_1px_3px_rgba(27,_37,_80,_0.14))]">
                 <div
                   className="absolute left-0 top-[1px] bg-clip-text bg-no-repeat text-transparent bg-gradient-to-r py-4 from-purple-500 via-violet-500 to-pink-500 [text-shadow:0_0_rgba(0,0,0,0.1)]">
-                  <span className="">imkoniyatlari</span>
+                  <span className="">Imkoniyatlari</span>
                 </div>
                 <div
                   className="relative bg-clip-text text-transparent bg-no-repeat bg-gradient-to-r from-purple-500 via-violet-500 to-pink-500 py-4">
-                  <span className="">imkoniyatlari</span>
+                  <span className="">Imkoniyatlari</span>
                 </div>
               </div>
             </h2>

@@ -62,7 +62,7 @@ export function TracingBeamDemo() {
                   {item.description}
                 </div>
 
-                <Link href="/platform">
+                <Link href="/kirish">
                   <Button>Sinab ko‘rish</Button>
                 </Link>
               </div>

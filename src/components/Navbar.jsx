@@ -50,8 +50,8 @@ const Navbar = () => {
         transition={{ duration: 0.4, ease: "easeOut" }}
       >
         <ThemeToggler />
-        <Link href="/platform">
-          <Button variant="outline">Platformaga kirish</Button>
+        <Link href="/kirish">
+          <Button variant="outline" className="cursor-pointer transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-white/10 active:translate-y-0">Kirish</Button>
         </Link>
       </motion.div>
     </motion.header>

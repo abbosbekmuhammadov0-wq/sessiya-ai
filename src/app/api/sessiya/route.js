@@ -47,34 +47,55 @@ export async function POST(req) {
 }
 Talablar: quiz bo'limida kamida 6 ta (difficulty qiymati "Oson", "O'rta" yoki "Qiyin" bo'lsin), flashcards bo'limida kamida 4 ta savol bo'lsin. Matn:\n\n${text}`;
 
-    const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            responseMimeType: "application/json",
-            temperature: 0.4,
-          },
-        }),
-      }
-    );
+    const models = [
+      "gemini-3.5-flash-lite",
+      "gemini-2.5-flash-lite",
+      "gemini-3-flash-preview",
+    ];
+    const requestBody = JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: {
+        responseMimeType: "application/json",
+        temperature: 0.4,
+      },
+    });
 
-    const data = await response.json();
-    if (!response.ok) {
-      return NextResponse.json(
-        { error: data?.error?.message || "Gemini API xatoligi yuz berdi." },
-        { status: 500 }
+    for (let i = 0; i < models.length; i++) {
+      const response = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${models[i]}:generateContent?key=${apiKey}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: requestBody,
+        }
       );
+
+      const data = await response.json().catch(() => ({}));
+      if (response.ok) {
+        const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
+        const cleanJson = rawText.replace(/^```json\s*|\s*```$/g, "").trim();
+        const parsed = JSON.parse(cleanJson);
+        return NextResponse.json(parsed);
+      }
+
+      const message = data?.error?.message || "Gemini API xatoligi yuz berdi.";
+      const isRetryable =
+        response.status === 503 ||
+        response.status === 429 ||
+        /high demand/i.test(message);
+
+      if (isRetryable && i < models.length - 1) {
+        await new Promise((resolve) => setTimeout(resolve, 800));
+        continue;
+      }
+
+      return NextResponse.json({ error: message }, { status: 500 });
     }
 
-    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "{}";
-    const cleanJson = rawText.replace(/^```json\s*|\s*```$/g, "").trim();
-    const parsed = JSON.parse(cleanJson);
-
-    return NextResponse.json(parsed);
+    return NextResponse.json(
+      { error: "Gemini API xatoligi yuz berdi." },
+      { status: 500 }
+    );
   } catch (err) {
     return NextResponse.json(
       { error: "Serverda xatolik: " + err.message },

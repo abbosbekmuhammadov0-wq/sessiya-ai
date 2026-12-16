@@ -1,9 +1,9 @@
 {
-  "name": "quizify",
+  "name": "sessiyaai",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
@@ -44,7 +44,6 @@
     "next-auth": "^4.24.11",
     "next-cloudinary": "^6.16.0",
     "next-themes": "^0.4.6",
-    "openai": "^4.89.0",
     "pdfkit": "^0.16.0",
     "pdfkit-table": "^0.1.99",
     "react": "^19.0.0",

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/hero-section";
 import { FeatureSection } from "@/components/feature-section";
+import { TracingBeamDemo } from "@/components/tracing";
 import { BackgroundBeamsDemo } from "@/components/back-beam";
 import { Slack } from "lucide-react";
 
@@ -10,6 +11,7 @@ export default function Home() {
     <>
       <Navbar />
       <HeroSection />
+      <TracingBeamDemo />
       <FeatureSection />
       <BackgroundBeamsDemo />
       <footer className="w-full border-t py-6 md:px-40">
@@ -22,13 +24,13 @@ export default function Home() {
           </p>
           <div className="flex gap-4">
             <Link
-              href="/platform"
+              href="/kirish"
               className="text-sm text-muted-foreground hover:text-foreground"
             >
               O‘qituvchi
             </Link>
             <Link
-              href="/platform"
+              href="/kirish"
               className="text-sm text-muted-foreground hover:text-foreground"
             >
               Talaba
